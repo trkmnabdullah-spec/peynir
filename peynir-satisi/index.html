@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anadolu Peynirleri | Premium Türk Peynir Satışı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">🧀</span>
+                <span class="logo-text">Anadolu Peynirleri</span>
+            </div>
+            <div class="header-right">
+                <nav class="nav">
+                    <a href="#" class="nav-link">Anasayfa</a>
+                    <a href="#" class="nav-link">Hakkımızda</a>
+                    <a href="#" class="nav-link">İletişim</a>
+                </nav>
+                <button class="cart-btn" id="cartBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Anadolu'nun En Güzel Peynirleri</h1>
+            <p class="hero-subtitle">Türkiye'nin dört bir yanından seçilmiş, el yapımı ve doğal peynirlerin buluşma noktası</p>
+            <button class="hero-btn" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                Ürünleri Keşfet
+            </button>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Özel Seçkiler</h2>
+                <p>Yöresel, güvenilir ve lezzetli peynir çeşitleri</p>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Ürünler JavaScript ile yüklenecek -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Panel -->
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>Alışveriş Sepeti</h2>
+            <button class="close-btn" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-content" id="cartContent">
+            <!-- Sepet içeriği JavaScript ile yüklenecek -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Ara Toplam:</span>
+                    <span id="cartSubtotal">₺0,00</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Toplam:</span>
+                    <span id="cartTotal">₺0,00</span>
+                </div>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Siparişi Tamamla</button>
+            <button class="clear-cart-btn" id="clearCartBtn">Sepeti Boşalt</button>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Anadolu Peynirleri</h3>
+                <p>Türkiye'nin en kaliteli yöresel peynirleri doğruca kapınıza</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="#">Anasayfa</a></li>
+                    <li><a href="#">Ürünler</a></li>
+                    <li><a href="#">Hakkımızda</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <p>📧 info@anadolupeynirleri.com</p>
+                <p>📞 +90 (212) 555-0123</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Anadolu Peynirleri. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
